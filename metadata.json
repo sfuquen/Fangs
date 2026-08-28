@@ -1,0 +1,6 @@
+{
+  "name": "OmniDesk - Workspace & Financial Hub",
+  "description": "Notion-style personal desktop dashboard featuring an iOS Wallet financial manager, debts and installments tracker, cashflow calculator, and FL Studio music project repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
